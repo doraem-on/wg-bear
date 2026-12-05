@@ -6,7 +6,7 @@ Welcome! We're excited that you're interested in contributing to the Belonging, 
 
 - **Public Calendar:** Stay informed about our meetings, events, and activities by checking our [public calendar](https://openssf.org/calendar).
 
-- **Slack Channel:** Join the conversation on our #wg-bear [OpenSSF Slack channel](https://openssf.slack.com/archives/C068TF7AH0U). This is the best place to ask questions, share ideas, and collaborate.
+- **Slack Channel:** Get a [Slack invite](https://slack.openssf.org/), or join the [#wg-bear channel](https://openssf.slack.com/archives/C068TF7AH0U). This is the best place to ask questions, share ideas, and collaborate.
 
 ## How to Contribute
 
@@ -47,6 +47,6 @@ We are committed to maintaining a welcoming, inclusive, and respectful environme
 - **Be Collaborative:** Work together to solve problems and build new initiatives.
 - **Be Open:** Share your knowledge and be open to learning from others.
 
-We’re excited to collaborate with you and appreciate your support in advancing open source cybersecurity!
+We’re excited to collaborate with you and appreciate your support in advancing belonging, empowerment, allyship, and representation in open source cybersecurity!
 
 For any questions or additional guidance, contact us through Slack or during our working group meetings. Let's build a better, more inclusive cybersecurity community together!
